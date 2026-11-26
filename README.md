@@ -64,6 +64,8 @@ fulfilled once invoiced.
 
 - Customers, users, orders and prices are fictional. The products (names and photos of
   well-known brands) come from a real distributor's catalogue.
-- Every deploy rebuilds the database from scratch, so the demo always starts clean.
+- The demo runs on a free hosting plan that sleeps when nobody is using it: the first
+  visit after a quiet spell can take about a minute to load.
+- Every start of the app rebuilds the database from scratch, so the demo always starts clean.
 - Password changes are disabled in the demo (shown greyed out), so that the demo accounts
   keep working for everyone.
